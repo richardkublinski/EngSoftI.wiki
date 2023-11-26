@@ -41,43 +41,4 @@ Características dos Usuários
 
 Clientes (Pessoa Física e Jurídica): Os clientes são os principais usuários do sistema bancário. Eles interagem com o sistema para realizar operações financeiras e acessar informações de conta. Eles variam em termos de conhecimento técnico, com alguns sendo experientes em operações bancárias e outros não.
 
-Funcionários do Banco (Caixa e Gerente): Os funcionários do banco usam o sistema para auxiliar os clientes em suas transações, executar tarefas administrativas e autorizar operações especiais. Eles geralmente têm um nível mais avançado de treinamento e acesso a funcionalidades adicionais do sistema.
-@richardkublinski
-Owner
-Author
-[richardkublinski](https://github.com/richardkublinski) commented [on Oct 27](https://github.com/richardkublinski/EngSoftI/issues/1#issuecomment-1783574824)
-@radamesp7 posso postar aqui tô tentando me virar pra postar não sei mexer no guithub faltam 2 intens
-
-@richardkublinski
-Owner
-Author
-[richardkublinski](https://github.com/richardkublinski) commented [last month](https://github.com/richardkublinski/EngSoftI/issues/1#issuecomment-1783630034)
-Professor, eu nao sei como fazer. Eu linquei no repositório da Professora Monica, eu consegui colocar numa pagina.
-Obrigado,
-
-@richardkublinski
-
-
-Add a comment
-Comment
- 
-Add your comment here...
- 
-Remember, contributions to this repository should follow our [GitHub Community Guidelines](https://docs.github.com/articles/github-community-guidelines).
-Assignees
-No one—
-Labels
-None yet
-Projects
-None yet
-Milestone
-No milestone
-Development
- for this issue or link a pull request.
-Notifications
-Customize
-You’re receiving notifications because you’re watching this repository.
-1 participant
-@richardkublinski
- 
- Delete issue
+Funcionários do Banco (Caixa e Gerente): Os funcionários do banco usam o sistema para auxiliar os clientes em suas transações, executar tarefas administrativas e autorizar operações especiais. Eles geralmente têm um nível mais avançado de treinamento e acesso a funcionalidades adicionais do sistema
