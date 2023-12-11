@@ -42,3 +42,7 @@ Autenticar usuários através de autorização e senha.
 Clientes (Pessoa Física e Jurídica): Os clientes são os principais usuários do sistema bancário. Eles interagem com o sistema para realizar operações financeiras e acessar informações de conta. Eles variam em termos de conhecimento técnico, com alguns sendo experientes em operações bancárias e outros não.
 
 Funcionários do Banco (Caixa e Gerente): Os funcionários do banco usam o sistema para auxiliar os clientes em suas transações, executar tarefas administrativas e autorizar operações especiais. Eles geralmente têm um nível mais avançado de treinamento e acesso a funcionalidades adicionais do sistema
+
+# Diagramas de caso de uso
+
+![trabalho A2_page-0001](https://github.com/richardkublinski/EngSoftI/assets/147009291/e2b5c483-0700-428c-9000-52a0b0f506fa)
